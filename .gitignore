@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+# local scan outputs
+*.csv
+*.json
+!examples/*.json
+!examples/*.csv
+.DS_Store

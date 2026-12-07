@@ -1,0 +1,3 @@
+# Core checks degrade gracefully without these, but install both for full output:
+dnspython>=2.4    # MX lookups (mail-capable detection)
+requests>=2.31    # HTTP liveness + page title
